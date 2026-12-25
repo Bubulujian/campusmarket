@@ -1,0 +1,4 @@
+// 顶层构建文件：只声明 Android Gradle 插件版本，具体配置放在 app/build.gradle
+plugins {
+    id 'com.android.application' version '9.3.0' apply false
+}
